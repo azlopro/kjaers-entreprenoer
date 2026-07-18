@@ -13,6 +13,8 @@ grupper:
         alt: Planeret jordareal bag en nybygget villa
       - src: jord-stoettemur.jpg
         alt: Ny støttemur og planeret jord foran en villa
+      - src: jord-graesplaene.jpg
+        alt: Klargøring af jord til ny græsplæne bag en villa
   - titel: Beton
     billeder:
       - src: beton-armering.jpg
@@ -29,3 +31,7 @@ grupper:
         alt: Nylagt havebelægning med afløbsrende
       - src: belaegning-cortenstaal.jpg
         alt: Ny belægning med plantekasse i cortenstål ved terrasse
+      - src: belaegning-indkoersel.jpg
+        alt: Stor nylagt indkørsel med belægningssten i solskin
+      - src: belaegning-cirkel.jpg
+        alt: Belægningssten lagt i cirkulært mønster på en rund terrasse
