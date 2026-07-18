@@ -137,6 +137,18 @@ h2.sektion-titel{font-size:clamp(26px,3.4vw,34px);margin-bottom:14px}
 .fakta .tal{display:block;font-family:'Space Grotesk',sans-serif;font-size:32px;font-weight:700;line-height:1.1;color:var(--blaaprint)}
 .fakta .label{color:var(--dis);font-size:14px}
 
+/* ── Referencer: foto-væg ──────────────────── */
+.foto-gruppe{margin-bottom:52px}
+.foto-gruppe:last-child{margin-bottom:0}
+.foto-gruppe h3{font-family:'Space Grotesk',sans-serif;font-size:14px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--gul-moerk);margin-bottom:16px;display:flex;align-items:center;gap:10px}
+.foto-gruppe h3::before{content:"";width:9px;height:9px;background:var(--gul);flex-shrink:0}
+.foto-vaeg{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:4px}
+.foto-vaeg a{display:block}
+.foto-vaeg figure{position:relative;overflow:hidden;background:var(--blaaprint)}
+.foto-vaeg img{filter:grayscale(60%) contrast(1.1) brightness(.95);transform:scale(1.04);transition:filter .4s ease,transform .4s ease}
+.foto-vaeg a:hover img,.foto-vaeg a:focus-visible img{filter:grayscale(0%) contrast(1) brightness(1);transform:scale(1.1)}
+.foto-vaeg figure::after{content:"";position:absolute;inset:0;box-shadow:inset 0 0 0 1px rgba(242,194,48,.4);pointer-events:none}
+
 /* ── Prosa ─────────────────────────────────── */
 .prosa{max-width:68ch}
 .prosa h2{font-size:27px;margin:36px 0 14px}

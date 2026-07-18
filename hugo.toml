@@ -30,6 +30,11 @@ disableKinds = ["taxonomy", "term", "rss", "section"]
   weight = 20
 
 [[menus.main]]
+  name = "Referencer"
+  pageRef = "/referencer"
+  weight = 25
+
+[[menus.main]]
   name = "Om os"
   pageRef = "/om-os"
   weight = 30

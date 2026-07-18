@@ -1,0 +1,31 @@
+grupper:
+  - titel: Kloak
+    billeder:
+      - src: kloak-faskine.jpg
+        alt: Faskine (nedsivningskrat) under nedgravning i baghave
+      - src: kloak-ledning.jpg
+        alt: Ny ledning lagt i rende ved sokkel, under udgravning
+      - src: kloak-afloebsrende.jpg
+        alt: Nylagt belægning med afløbsrende langs facaden
+  - titel: Jord
+    billeder:
+      - src: jord-planering.jpg
+        alt: Planeret jordareal bag en nybygget villa
+      - src: jord-stoettemur.jpg
+        alt: Ny støttemur og planeret jord foran en villa
+  - titel: Beton
+    billeder:
+      - src: beton-armering.jpg
+        alt: Armeringsjern og isolering klar til støbning af fundament
+      - src: beton-armering-mark.jpg
+        alt: Armeret fundamentsplade på en åben mark
+  - titel: Belægning
+    billeder:
+      - src: belaegning-terrasse.jpg
+        alt: Ny terrasse med muret støttemur
+      - src: belaegning-plantekasse.jpg
+        alt: Nylagt terrasse med plantekasse i cortenstål
+      - src: belaegning-rendedaeksel.jpg
+        alt: Nylagt havebelægning med afløbsrende
+      - src: belaegning-cortenstaal.jpg
+        alt: Ny belægning med plantekasse i cortenstål ved terrasse

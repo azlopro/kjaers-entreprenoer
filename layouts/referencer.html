@@ -1,0 +1,25 @@
+{{ define "main" }}
+{{ partial "side-hoved.html" . }}
+
+<section class="gitter">
+  <div class="wrap">
+    <div class="prosa">{{ .Content }}</div>
+
+    {{ range site.Data.referencer.grupper }}
+    <div class="foto-gruppe">
+      <h3>{{ .titel }}</h3>
+      <div class="foto-vaeg">
+        {{ range .billeder }}
+        {{ $img := resources.Get (printf "billeder/referencer/%s" .src) }}
+        <a href="{{ $img.Permalink }}" target="_blank" rel="noopener" aria-label="Se {{ .alt | lower }} i fuld størrelse">
+          <figure>
+            {{ partial "billede.html" (dict "src" (printf "referencer/%s" .src) "alt" .alt "fill" "640x640" "loading" "eager") }}
+          </figure>
+        </a>
+        {{ end }}
+      </div>
+    </div>
+    {{ end }}
+  </div>
+</section>
+{{ end }}
