@@ -1,0 +1,20 @@
+{{- $skema := dict
+  "@context" "https://schema.org"
+  "@type" "GeneralContractor"
+  "@id" (printf "%s#virksomhed" site.Home.Permalink)
+  "name" site.Title
+  "description" site.Params.beskrivelse
+  "url" site.Home.Permalink
+  "foundingDate" site.Params.etableret
+  "vatID" (printf "DK%s" (replace site.Params.cvr " " ""))
+  "address" (dict
+    "@type" "PostalAddress"
+    "streetAddress" site.Params.adresse
+    "postalCode" site.Params.postnr
+    "addressLocality" site.Params.by
+    "addressCountry" "DK")
+  "areaServed" "Horsens og omegn"
+}}
+{{- if site.Params.telefon }}{{ $skema = merge $skema (dict "telephone" (printf "+45 %s" site.Params.telefon)) }}{{ end }}
+{{- if site.Params.email }}{{ $skema = merge $skema (dict "email" site.Params.email) }}{{ end }}
+<script type="application/ld+json">{{ $skema | jsonify | safeJS }}</script>

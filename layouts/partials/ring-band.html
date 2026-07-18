@@ -1,0 +1,13 @@
+<section class="ring-band">
+  <div class="wrap">
+    <div>
+      <h2>Har du en opgave i jorden?</h2>
+      <p>Ring eller skriv, så kigger vi på den.</p>
+    </div>
+    {{ if site.Params.telefon }}
+    <a class="btn" href="tel:{{ site.Params.telefonLink }}">Ring {{ site.Params.telefon }}</a>
+    {{ else }}
+    <a class="btn" href="{{ (site.GetPage "/kontakt").RelPermalink }}">Se kontaktoplysninger</a>
+    {{ end }}
+  </div>
+</section>

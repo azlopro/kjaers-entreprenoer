@@ -1,0 +1,30 @@
+// Cloudflare — konfiguration for Kjær's Entreprenørforretning
+//
+// Bruger den Workers-static-assets-model, der virkede for HP Service Tech og
+// K Regnskab (se disse projekters wrangler.jsonc-kommentarer for baggrund),
+// IKKE den ældre "pages_build_output_dir"-model.
+//
+// OBS: "name" herunder er et GÆT ("kjaers-entreprenoer") — der er endnu ikke
+// oprettet noget Cloudflare-projekt for dette site. Når det oprettes (forbind
+// GitHub-repoet), TJEK det faktiske projektnavn i dashboardet og ret "name"
+// til at matche, hvis det afviger.
+//
+// I Cloudflare-dashboardet (Workers & Pages → [projektnavn] → Settings → Build):
+//   Build command:   hugo --gc --minify
+//   Env-variabel:    HUGO_VERSION = 0.164.0
+//
+// Firmaet havde tidligere hjemmesiden xn--kjrs-entreprenr-ylb23a.dk
+// ("kjærs-entreprenør.dk"), som er død (DNS SERVFAIL, bekræftet 18/7-2026).
+// baseURL herunder (kjaers-entreprenoer.dk) er et FORSLAG til nyt domæne,
+// IKKE noget der er registreret eller bekræftet med Michael endnu.
+{
+  "name": "kjaers-entreprenoer",
+  "compatibility_date": "2026-07-18",
+  "build": {
+    "command": "chmod a+x build.sh && ./build.sh"
+  },
+  "assets": {
+    "directory": "./public",
+    "not_found_handling": "404-page"
+  }
+}

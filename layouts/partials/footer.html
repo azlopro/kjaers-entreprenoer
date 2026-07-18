@@ -1,0 +1,25 @@
+<footer>
+  <div class="wrap">
+    <div>
+      {{ with resources.Get "billeder/logo-badge.svg" }}<img class="badge" src="{{ .RelPermalink }}" alt="">{{ end }}
+      <p>Kjær's Entreprenørforretning ApS<br>
+      {{ site.Params.adresse }} · {{ site.Params.postnrBy }}<br>
+      {{ if site.Params.telefon }}Telefon: <a href="tel:{{ site.Params.telefonLink }}">{{ site.Params.telefon }}</a><br>{{ else }}<span class="mangler">Telefonnummer tilføjes</span><br>{{ end }}
+      {{ if site.Params.email }}E-mail: <a href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a>{{ else }}<span class="mangler">E-mail tilføjes</span>{{ end }}</p>
+    </div>
+    <div>
+      <h4>Genveje</h4>
+      <p>{{ range site.Menus.main }}<a href="{{ .URL }}">{{ .Name }}</a><br>{{ end }}<a href="{{ (site.GetPage "/persondatapolitik").RelPermalink }}">Persondatapolitik</a></p>
+    </div>
+    <div>
+      <h4>Virksomheden</h4>
+      <p>CVR-nr.: {{ site.Params.cvr }}<br>
+      Etableret {{ site.Params.etableret }}<br>
+      Indehaver: {{ site.Params.ejer }}</p>
+    </div>
+    <div class="footer-bund">
+      <span>© {{ site.Params.etableret }}–{{ now.Year }} Kjær's Entreprenørforretning ApS · CVR-nr.: {{ site.Params.cvr }}</span>
+      <a href="#top">Til toppen ↑</a>
+    </div>
+  </div>
+</footer>

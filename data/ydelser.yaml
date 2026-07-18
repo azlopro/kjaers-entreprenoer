@@ -1,0 +1,14 @@
+kerne: "Kjær's Entreprenørforretning ApS tager opgaver inden for kloak, jord og beton, for erhverv såvel som private."
+liste:
+  - kode: "01 · Kloak"
+    titel: Kloakservice
+    beskrivelse: Reparation, renovering og nyanlæg af kloakledninger og brønde.
+  - kode: "02 · Jord"
+    titel: Jordarbejde
+    beskrivelse: Udgravning, planering og terrænregulering.
+  - kode: "03 · Beton"
+    titel: Betonarbejde
+    beskrivelse: Støbning af fundamenter, belægninger og betonkonstruktioner.
+  - kode: "04 · Andet"
+    titel: Andre opgaver
+    beskrivelse: Står din opgave ikke på listen? Ring alligevel. Vi tager stilling til de fleste opgaver i jorden.

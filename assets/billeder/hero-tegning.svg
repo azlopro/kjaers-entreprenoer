@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="tegn-titel">
+  <title id="tegn-titel">Teknisk tegning af kloakledning under terræn</title>
+  <defs>
+    <pattern id="jord" width="14" height="14" patternTransform="rotate(45)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="14" stroke="#3C5878" stroke-width="1.5"/>
+    </pattern>
+  </defs>
+
+  <!-- Terræn / jordlag -->
+  <rect x="0" y="150" width="640" height="270" fill="url(#jord)"/>
+  <line x1="0" y1="150" x2="640" y2="150" stroke="#F4F1E6" stroke-width="3"/>
+
+  <!-- Manhuller ved terræn -->
+  <circle cx="90" cy="150" r="12" fill="#122A45" stroke="#F2C230" stroke-width="4"/>
+  <circle cx="520" cy="150" r="12" fill="#122A45" stroke="#F2C230" stroke-width="4"/>
+
+  <!-- Ledning mellem brøndene -->
+  <path d="M90,162 C90,230 220,250 320,250 C420,250 550,230 520,162" fill="none" stroke="#F4F1E6" stroke-width="6" stroke-linecap="round" stroke-dasharray="1 18" stroke-linejoin="round"/>
+  <path d="M90,162 C90,230 220,250 320,250 C420,250 550,230 520,162" fill="none" stroke="#F4F1E6" stroke-width="6" stroke-linecap="round" opacity=".9"/>
+
+  <!-- Rørbrønd i midten (tværsnit) -->
+  <circle cx="320" cy="270" r="34" fill="#122A45" stroke="#F4F1E6" stroke-width="4"/>
+  <circle cx="320" cy="270" r="16" fill="#0B1C30" stroke="#F2C230" stroke-width="3"/>
+
+  <!-- Dimensionslinje: dybde -->
+  <line x1="440" y1="150" x2="440" y2="270" stroke="#F2C230" stroke-width="2"/>
+  <path d="M434,150 L446,150 M434,270 L446,270" stroke="#F2C230" stroke-width="2"/>
+  <text x="452" y="215" fill="#F2C230" font-family="'Space Grotesk',sans-serif" font-size="18" font-weight="600">1,35 M</text>
+
+  <!-- Terræn-kote-markør -->
+  <g transform="translate(180,150)">
+    <path d="M0,0 L-10,16 L10,16 Z" fill="#F4F1E6"/>
+    <text x="16" y="13" fill="#F4F1E6" font-family="'Space Grotesk',sans-serif" font-size="15" font-weight="600">±0,00</text>
+  </g>
+
+  <!-- Målestok -->
+  <text x="24" y="400" fill="#7C93AE" font-family="'Space Grotesk',sans-serif" font-size="13" letter-spacing="1">MÅL 1:50 · KLOAK · JORD · BETON</text>
+</svg>

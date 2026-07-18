@@ -1,0 +1,10 @@
+{{ define "main" }}
+{{ partial "side-hoved.html" . }}
+
+<section>
+  <div class="wrap">
+    {{ partial "kontakt-grid.html" . }}
+    <p style="margin-top:32px"><a href="https://maps.google.com/?q={{ site.Params.adresse | urlquery }},+{{ site.Params.postnrBy | urlquery }}" target="_blank" rel="noopener"><strong>Åbn rutevejledning i Google Maps →</strong></a></p>
+  </div>
+</section>
+{{ end }}

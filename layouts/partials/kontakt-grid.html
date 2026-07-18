@@ -1,0 +1,17 @@
+<div class="kontakt-grid">
+  <div class="kontakt-info">
+    <h3>Ring, eller skriv</h3>
+    {{ if site.Params.telefon }}
+    <a class="tel" href="tel:{{ site.Params.telefonLink }}">{{ site.Params.telefon }}</a>
+    {{ else }}
+    <p class="mangler">Telefonnummer tilføjes</p>
+    {{ end }}
+    <p>{{ site.Params.adresse }} · {{ site.Params.postnrBy }}</p>
+    <p>{{ if site.Params.email }}E-mail: <a href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a>{{ else }}<span class="mangler">E-mail tilføjes</span>{{ end }}</p>
+    <p class="stille">CVR-nr.: {{ site.Params.cvr }}<br>Indehaver: {{ site.Params.ejer }}</p>
+  </div>
+  <div>
+    <h3>Sådan foregår det</h3>
+    <p>Vi arbejder ude på opgaven, ikke fra et kontor med åbningstider. Ring eller skriv, så tager vi en snak om, hvad opgaven kræver.</p>
+  </div>
+</div>
