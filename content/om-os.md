@@ -4,6 +4,8 @@ layout: page
 description: Kjær's Entreprenørforretning ApS er et lokalt entreprenørfirma i Horsens, stiftet i 2024 af Michael Kjær Marquardsen, aut. kloakmester. Kloak, belægning, jord og beton.
 eyebrow: Om firmaet
 manchet: Et lokalt entreprenørfirma i Horsens, drevet af en autoriseret kloakmester.
+billede: om-os-vogn.jpg
+billedeAlt: Kjær's Entreprenørforretnings servicevogn parkeret ved en nylagt indkørsel
 ---
 
 <!-- TODO (Christian/Michael): teksten er skrevet ud fra CVR-oplysninger + firmaets

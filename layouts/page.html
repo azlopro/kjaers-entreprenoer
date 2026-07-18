@@ -3,9 +3,18 @@
 
 <section>
   <div class="wrap">
+    {{ with .Params.billede }}
+    <div class="billed-tekst" style="margin-bottom:48px">
+      {{ partial "billede.html" (dict "src" . "alt" ($.Params.billedeAlt | default $.Title) "sizes" "(max-width: 820px) 100vw, 50vw") }}
+      <div class="prosa">
+        {{ $.Content }}
+      </div>
+    </div>
+    {{ else }}
     <div class="prosa">
       {{ .Content }}
     </div>
+    {{ end }}
   </div>
 </section>
 {{ end }}

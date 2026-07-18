@@ -17,4 +17,6 @@
 }}
 {{- if site.Params.telefon }}{{ $skema = merge $skema (dict "telephone" (printf "+45 %s" site.Params.telefon)) }}{{ end }}
 {{- if site.Params.email }}{{ $skema = merge $skema (dict "email" site.Params.email) }}{{ end }}
+{{- with resources.Get "billeder/hero-vogn.jpg" }}{{ $skema = merge $skema (dict "image" .Permalink) }}{{ end }}
+{{- with resources.Get "billeder/logo-firma.png" }}{{ $skema = merge $skema (dict "logo" .Permalink) }}{{ end }}
 <script type="application/ld+json">{{ $skema | jsonify | safeJS }}</script>
