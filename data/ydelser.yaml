@@ -1,14 +1,25 @@
-kerne: "Kjær's Entreprenørforretning ApS tager opgaver inden for kloak, jord og beton, for erhverv såvel som private."
+kerne: "Kjær's Entreprenørforretning ApS tager opgaver inden for kloak, belægning, jord og beton, for erhverv såvel som private."
 liste:
   - kode: "01 · Kloak"
     titel: Kloakservice
-    beskrivelse: Reparation, renovering og nyanlæg af kloakledninger og brønde.
-  - kode: "02 · Jord"
+    beskrivelse: Reparation, renovering og nyanlæg af kloakledninger og brønde. Udført af aut. kloakmester.
+    billede: ydelse-kloak.jpg
+    alt: Aut. kloakmester lægger kloakrør i udgravet rende ved en ny sokkel
+  - kode: "02 · Belægning"
+    titel: Belægning
+    beskrivelse: Fliser, belægningssten og indkørsler, lagt i mark og på plan.
+    billede: ydelse-belaegning.jpg
+    alt: Nylagt fliseareal foran en villa i skumringen
+  - kode: "03 · Jord"
     titel: Jordarbejde
     beskrivelse: Udgravning, planering og terrænregulering.
-  - kode: "03 · Beton"
+    billede: ydelse-jord.jpg
+    alt: Planeret jordareal klar til støbning, med gravemaskine i baggrunden
+  - kode: "04 · Beton"
     titel: Betonarbejde
     beskrivelse: Støbning af fundamenter, belægninger og betonkonstruktioner.
-  - kode: "04 · Andet"
-    titel: Andre opgaver
+    billede: ydelse-beton.jpg
+    alt: Nystøbt betonplade i regnvejr, omgivet af efterårsfarvet skov
+andet:
+  - titel: Andre opgaver
     beskrivelse: Står din opgave ikke på listen? Ring alligevel. Vi tager stilling til de fleste opgaver i jorden.

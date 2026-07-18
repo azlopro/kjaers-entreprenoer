@@ -1,7 +1,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 {{- $titel := printf "%s – %s" .Title site.Title }}
-{{- if .IsHome }}{{ $titel = printf "%s – Kloak, jord og beton i Horsens-området" site.Title }}{{ end }}
+{{- if .IsHome }}{{ $titel = printf "%s – Kloak, belægning, jord og beton i Horsens-området" site.Title }}{{ end }}
 <title>{{ $titel }}</title>
 <meta name="description" content="{{ .Description | default site.Params.beskrivelse }}">
 <link rel="canonical" href="{{ .Permalink }}">

@@ -1,7 +1,7 @@
 <footer>
   <div class="wrap">
     <div>
-      {{ with resources.Get "billeder/logo-badge.svg" }}<img class="badge" src="{{ .RelPermalink }}" alt="">{{ end }}
+      {{ with resources.Get "billeder/logo-firma.png" }}<img class="firmalogo" src="{{ (.Resize "400x").RelPermalink }}" alt="Kjær's Entreprenørforretning">{{ end }}
       <p>Kjær's Entreprenørforretning ApS<br>
       {{ site.Params.adresse }} · {{ site.Params.postnrBy }}<br>
       {{ if site.Params.telefon }}Telefon: <a href="tel:{{ site.Params.telefonLink }}">{{ site.Params.telefon }}</a><br>{{ else }}<span class="mangler">Telefonnummer tilføjes</span><br>{{ end }}

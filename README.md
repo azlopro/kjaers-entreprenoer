@@ -8,10 +8,13 @@ Bygget "på spekulation" ud fra offentlige CVR-oplysninger, ligesom K Regnskab-s
 
 **Baggrund for leadet:** Firmaet havde tidligere en hjemmeside på xn--kjrs-entreprenr-ylb23a.dk ("kjærs-entreprenør.dk"), som nu er død (DNS SERVFAIL). CVR viser firmaet som aktivt og ikke i økonomiske vanskeligheder. Ingen Facebook-side fundet ved research 18/7-2026 (bemærk: der findes et lignende, men ANDET firma, "KJ Entreprenør Forretning ApS" på Vorsøvej, som har en fungerende side kj-ent.dk — forveksl ikke de to).
 
-**Mangler før det kan gå i luften:**
-1. **Konkrete ydelser.** `data/ydelser.yaml` bruger de tre kategorier (kloak/jord/beton), som stod på den gamle, nu døde hjemmeside. Ikke bekræftet af Michael.
-2. **Billeder.** Ingen rigtige billeder af firmaets arbejde endnu. Hero-grafikken er en selvlavet teknisk tegning (SVG, `assets/billeder/hero-tegning.svg`) i stedet for en generisk stockfoto af en tilfældig håndværker. Erstat gerne dele af sitet med rigtige billeder, når/hvis de bliver tilgængelige.
-3. **Domænenavn.** `kjaers-entreprenoer.dk` i `hugo.toml`/`wrangler.jsonc` er kun et forslag. Det gamle domæne (kjærs-entreprenør.dk) er teknisk set stadig deres, men peger ikke på noget — afklar om det skal genoplives i stedet.
+**Opdateret 19/7-2026 — Christian tilføjede firmaets eget logo og 16 rigtige billeder fra Facebook:**
+
+1. ~~Konkrete ydelser~~ — delvist løst. Firmaets eget logo (`assets/billeder/logo-firma.png`, fra siden af servicevognen) viser de fire rigtige kategorier i denne rækkefølge: **Kloak, Belægning, Jord, Beton** — samt at Michael er **aut. kloakmester** (en beskyttet titel, tilføjet i copy). `data/ydelser.yaml` er opdateret til at matche. Beskrivelserne under hver kategori er dog stadig generiske, ikke Michaels egne ord.
+2. ~~Billeder~~ — løst for hero + ydelser-siden. `assets/billeder/hero-vogn.jpg` (servicevognen i en mark, tydelig branding) bruges nu som hero-baggrund — filen hed selv "billedeafvogn-til-hero.jpg", så det var tydeligt tiltænkt. Et rigtigt billede pr. ydelseskategori er valgt ud fra de 16 Facebook-billeder og matchet til korrekt fag. Den selvlavede tekniske tegning (`hero-tegning.svg`) er IKKE fjernet — den er flyttet ned til at illustrere "Et lokalt entreprenørfirma"-sektionen i stedet.
+   - **~10 ubrugte billeder** ligger stadig i `assets/billeder/fb-raw/` — gode kandidater til en fremtidig referencer-/galleri-side, ikke brugt endnu for ikke at overfylde sitet.
+3. **Domænenavn** — stadig uafklaret. `kjaers-entreprenoer.dk` er kun et forslag. Det gamle domæne (kjærs-entreprenør.dk) er teknisk set stadig deres, men peger ikke på noget.
+4. **CVR-uoverensstemmelse opdaget:** Servicevognens påmaling viser CVR 33822839 (den gamle enkeltmandsvirksomhed), mens sitet bruger 44791595 (den nuværende, aktive ApS — bekræftet korrekt i CVR-registret). Vognen er sandsynligvis bare ikke ompaint siden omdannelsen til ApS. Værd at nævne over for Michael, men ApS-nummeret er det juridisk korrekte at bruge.
 
 ## Design
 

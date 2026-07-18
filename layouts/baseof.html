@@ -16,8 +16,7 @@
 <header>
   <nav aria-label="Hovedmenu">
     <a class="logo" href="{{ site.Home.RelPermalink }}">
-      {{- with resources.Get "billeder/logo-badge.svg" }}<img class="badge" src="{{ .RelPermalink }}" alt="">{{ end -}}
-      <span class="navn">Kjær's Entreprenørforretning<span>Kloak · Jord · Beton</span></span>
+      {{- with resources.Get "billeder/logo-firma.png" }}<img class="firmalogo" src="{{ (.Resize "400x").RelPermalink }}" alt="Kjær's Entreprenørforretning, aut. kloakmester">{{ end -}}
     </a>
     <button class="burger" aria-label="Åbn menu" aria-expanded="false" aria-controls="menu">☰</button>
     <ul class="navlinks" id="menu">

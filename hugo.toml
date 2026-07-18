@@ -7,7 +7,7 @@ enableRobotsTXT = true
 disableKinds = ["taxonomy", "term", "rss", "section"]
 
 [params]
-  beskrivelse = "Kjær's Entreprenørforretning ApS udfører kloakservice, jordarbejde og betonarbejde for erhverv og private i Horsens og omegn. Stiftet 2024."
+  beskrivelse = "Kjær's Entreprenørforretning ApS udfører kloakservice, belægning, jordarbejde og betonarbejde for erhverv og private i Horsens og omegn. Aut. kloakmester. Stiftet 2024."
   ejer = "Michael Kjær Marquardsen"
   telefon = "52 39 99 30"
   telefonLink = "+4552399930"

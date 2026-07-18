@@ -4,10 +4,23 @@
 <section>
   <div class="wrap">
     <div class="prosa">{{ .Content }}</div>
-    <div class="ydelser-grid" style="margin-top:40px">
+
+    <div class="opgave-grid" style="margin-top:40px">
       {{ range site.Data.ydelser.liste }}
+      <article class="opgave-kort">
+        {{ partial "billede.html" (dict "src" .billede "alt" .alt "sizes" "(max-width: 700px) 100vw, (max-width: 1100px) 50vw, 380px") }}
+        <div class="opgave-tekst">
+          <span class="kode">{{ .kode }}</span>
+          <h3>{{ .titel }}</h3>
+          <p>{{ .beskrivelse }}</p>
+        </div>
+      </article>
+      {{ end }}
+    </div>
+
+    <div class="ydelser-grid" style="margin-top:2px">
+      {{ range site.Data.ydelser.andet }}
       <div class="ydelse">
-        <span class="kode">{{ .kode }}</span>
         <h3>{{ .titel }}</h3>
         <p>{{ .beskrivelse }}</p>
       </div>

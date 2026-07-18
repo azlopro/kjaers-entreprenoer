@@ -1,11 +1,14 @@
 {{ define "main" }}
 
 <section class="hero">
+  <div class="hero-foto">
+    {{ with resources.Get "billeder/hero-vogn.jpg" }}<img src="{{ (.Resize "1920x q80").RelPermalink }}" alt="Kjær's Entreprenørforretnings servicevogn, mærket med kloak, belægning, jord og beton" loading="eager">{{ end }}
+  </div>
   <div class="wrap">
     <div class="indhold">
-      <p class="eyebrow">Kloak · Jord · Beton · Horsens-området</p>
+      <p class="eyebrow">Kloak · Belægning · Jord · Beton · Aut. kloakmester</p>
       <h1>Vi graver, støber og <em>får det til at holde.</em></h1>
-      <p class="lead">Kjær's Entreprenørforretning ApS udfører kloakservice, jordarbejde og betonarbejde for erhverv og private i Horsens og omegn.</p>
+      <p class="lead">Kjær's Entreprenørforretning ApS udfører kloakservice, belægning, jordarbejde og betonarbejde for erhverv og private i Horsens og omegn.</p>
       <div class="knapper">
         {{ if site.Params.telefon }}
         <a class="btn" href="tel:{{ site.Params.telefonLink }}">Ring {{ site.Params.telefon }}</a>
@@ -14,9 +17,6 @@
         {{ end }}
         <a class="btn sekundaer" href="{{ (site.GetPage "/ydelser").RelPermalink }}">Se ydelser</a>
       </div>
-    </div>
-    <div class="tegning-holder">
-      {{ with resources.Get "billeder/hero-tegning.svg" }}<img class="tegning" src="{{ .RelPermalink }}" alt="Teknisk tegning af en kloakledning under terræn, med dybdemål og brønde">{{ end }}
     </div>
   </div>
 </section>
@@ -35,13 +35,16 @@
   <div class="wrap">
     <h2 class="sektion-titel">Det udfører vi</h2>
     <p class="sektion-intro">{{ site.Data.ydelser.kerne }}</p>
-    <div class="ydelser-grid">
+    <div class="opgave-grid">
       {{ range site.Data.ydelser.liste }}
-      <div class="ydelse">
-        <span class="kode">{{ .kode }}</span>
-        <h3>{{ .titel }}</h3>
-        <p>{{ .beskrivelse }}</p>
-      </div>
+      <article class="opgave-kort">
+        {{ partial "billede.html" (dict "src" .billede "alt" .alt "sizes" "(max-width: 700px) 100vw, (max-width: 1100px) 50vw, 380px") }}
+        <div class="opgave-tekst">
+          <span class="kode">{{ .kode }}</span>
+          <h3>{{ .titel }}</h3>
+          <p>{{ .beskrivelse }}</p>
+        </div>
+      </article>
       {{ end }}
     </div>
     <p style="margin-top:28px"><a href="{{ (site.GetPage "/ydelser").RelPermalink }}">Se alle ydelser →</a></p>
@@ -50,11 +53,16 @@
 
 <section class="gitter">
   <div class="wrap">
-    <div class="prosa">
-      <h2 class="sektion-titel">Et lokalt entreprenørfirma</h2>
-      <p>Kjær's Entreprenørforretning ApS blev stiftet i {{ site.Params.etableret }} af {{ site.Params.ejer }} og holder til på {{ site.Params.adresse }} i Horsens.</p>
-      <p>Vi løser opgaven der, hvor den er, med et lille, fast hold, der kender jorden i lokalområdet.</p>
-      <p><a href="{{ (site.GetPage "/om-os").RelPermalink }}">Læs mere om firmaet →</a></p>
+    <div class="billed-tekst med-tegning">
+      <div class="prosa">
+        <h2 class="sektion-titel">Et lokalt entreprenørfirma</h2>
+        <p>Kjær's Entreprenørforretning ApS blev stiftet i {{ site.Params.etableret }} af {{ site.Params.ejer }}, autoriseret kloakmester, og holder til på {{ site.Params.adresse }} i Horsens.</p>
+        <p>Vi løser opgaven der, hvor den er, med et lille, fast hold, der kender jorden i lokalområdet.</p>
+        <p><a href="{{ (site.GetPage "/om-os").RelPermalink }}">Læs mere om firmaet →</a></p>
+      </div>
+      <div class="tegning-blok">
+        {{ with resources.Get "billeder/hero-tegning.svg" }}<img src="{{ .RelPermalink }}" alt="Teknisk tegning af en kloakledning under terræn, med dybdemål og brønde">{{ end }}
+      </div>
     </div>
   </div>
 </section>
