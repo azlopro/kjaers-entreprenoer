@@ -8,5 +8,7 @@ manchet: Fra en utæt kloak til støbning af et nyt fundament. Kontakt os for en
 
 <!-- TODO (Christian/Michael): de fire kategorier og billederne kommer fra
      firmaets eget logo (Kloak/Belægning/Jord/Beton) og rigtige Facebook-billeder
-     af udført arbejde, matchet til den rette kategori. Beskrivelserne under hver
-     er dog stadig generiske, ikke Michaels egne ord. Uddyb gerne. -->
+     af udført arbejde, matchet til den rette kategori. Beskrivelserne er nu tæt
+     parafraseret fra et gammelt stillingsopslag (delt af Christian 19/7) i stedet
+     for at være rent gættet — men stadig ikke ordret Michaels egne ord om selve
+     sitet. Uddyb gerne, hvis noget er forældet. -->

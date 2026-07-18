@@ -7,17 +7,17 @@ liste:
     alt: Aut. kloakmester lægger kloakrør i udgravet rende ved en ny sokkel
   - kode: "02 · Belægning"
     titel: Belægning
-    beskrivelse: Fliser, belægningssten og indkørsler, lagt i mark og på plan.
+    beskrivelse: Belægningssten og fliser, samt anlægsopgaver som anlægning af græsplæner.
     billede: ydelse-belaegning.jpg
     alt: Nylagt fliseareal foran en villa i skumringen
   - kode: "03 · Jord"
     titel: Jordarbejde
-    beskrivelse: Udgravning, planering og terrænregulering.
+    beskrivelse: Udgravning, sandpude, planering og terrænregulering, med egne maskiner.
     billede: ydelse-jord.jpg
     alt: Planeret jordareal klar til støbning, med gravemaskine i baggrunden
   - kode: "04 · Beton"
     titel: Betonarbejde
-    beskrivelse: Støbning af fundamenter, belægninger og betonkonstruktioner.
+    beskrivelse: Støbearbejde til nybyggeri, fundamenter, belægninger og betonkonstruktioner.
     billede: ydelse-beton.jpg
     alt: Nystøbt betonplade i regnvejr, omgivet af efterårsfarvet skov
 andet:
