@@ -8,7 +8,7 @@
 
 <div class="topline" id="top">
   <div class="wrap">
-    <span>{{ site.Params.adresse }} · {{ site.Params.postnrBy }}</span>
+    <span>{{ if site.Params.email }}<a href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a>{{ else }}<span class="mangler">E-mail tilføjes</span>{{ end }}</span>
     <span>{{ if site.Params.telefon }}Ring: <a href="tel:{{ site.Params.telefonLink }}">{{ site.Params.telefon }}</a>{{ else }}<span class="mangler">Telefonnummer tilføjes</span>{{ end }}</span>
   </div>
 </div>
